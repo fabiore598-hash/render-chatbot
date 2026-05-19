@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: render-chatbot
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: TUNNEL_URL
+        sync: false
+      - key: API_KEY
+        sync: false

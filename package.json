@@ -1,0 +1,14 @@
+{
+  "name": "render-chatbot",
+  "version": "1.0.0",
+  "description": "Chatbot collegato al PC tramite Cloudflare Tunnel",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
