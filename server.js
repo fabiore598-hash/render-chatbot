@@ -6,6 +6,7 @@ app.use(express.json());
 
 const TUNNEL_URL = process.env.TUNNEL_URL;
 const API_KEY = process.env.API_KEY;
+const PORT = process.env.PORT || 3000;
 
 async function callPC(message) {
   try {
@@ -28,6 +29,10 @@ app.post("/chat", async (req, res) => {
   res.json(reply);
 });
 
-app.listen(10000, () => {
-  console.log("Chatbot Render attivo sulla porta 10000");
+app.get("/", (req, res) => {
+  res.send("render-chatbot online");
+});
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Chatbot Render attivo sulla porta ${PORT}`);
 });
